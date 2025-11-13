@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroKart: Autonomous Delivery - Smart Complex Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for professional visuals -->
+    <script src="https://unpkg.com/lucide@latest"></script> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Custom Styles to enforce the high-tech theme */
+        .primary-color { color: #00BCD4; } /* Cyan/Turquoise Accent */
+        .bg-primary-dark { background-color: #0f4c81; } /* Deep Blue */
+        .btn-primary { background-color: #00BCD4; transition: background-color 0.2s; }
+        .btn-primary:hover { background-color: #008ba3; }
+
+        .hero-bg {
+            /* Placeholder for a visually appealing complex/drone image */
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(15, 76, 129, 0.6) 100%), 
+                        url('https://placehold.co/1600x800/0f4c81/ffffff?text=AeroKart+Drone+Flying+to+Balcony+at+Dusk');
+            background-size: cover;
+            background-position: center;
+        }
+        .section-heading { border-bottom: 3px solid #00BCD4; padding-bottom: 0.5rem; }
+        .card { box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08); }
+        .icon-box { background-color: rgba(0, 188, 212, 0.1); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="bg-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-3xl font-extrabold text-[#0f4c81] tracking-wider">AeroKart</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#problem" class="text-gray-600 hover:primary-color transition duration-150 font-medium">The Problem</a>
+                    <a href="#system" class="text-gray-600 hover:primary-color transition duration-150 font-medium">Technology</a>
+                    <a href="#features" class="text-gray-600 hover:primary-color transition duration-150 font-medium">Smart Features</a>
+                    <a href="#vision" class="text-gray-600 hover:primary-color transition duration-150 font-medium">The Smart Complex</a>
+                </div>
+                <a href="#contact" class="hidden md:block px-4 py-2 text-white rounded-lg font-semibold btn-primary shadow-md">
+                    Connect Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section: The Problem & Value Proposition -->
+    <section id="problem" class="hero-bg text-white pt-24 pb-32 md:py-48 flex items-center">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-5 leading-tight tracking-tight">
+                Instantly Solve the <span class="primary-color font-black">Last 500 Feet</span> Bottleneck
+            </h1>
+            <p class="text-xl sm:text-2xl font-light mb-10 max-w-3xl mx-auto opacity-90">
+                AeroKart delivers quick commerce orders (food, groceries, medicine) from your gate to your door in a guaranteed <strong class="font-semibold primary-color">3–5 minutes</strong>, securely and autonomously.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#features" class="px-8 py-3 bg-white text-[#0f4c81] font-bold rounded-xl hover:bg-gray-100 transition duration-300 text-lg shadow-2xl">
+                    Explore Smart Features
+                </a>
+                <a href="#system" class="px-8 py-3 border-2 border-white text-white font-bold rounded-xl hover:bg-white hover:text-[#0f4c81] transition duration-300 text-lg">
+                    See How It Works
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. The Core Problem & Current Friction -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="section-heading text-3xl md:text-4xl font-bold text-gray-800 mb-16 text-center">The Challenge: Friction and Delay</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10 text-center">
+                
+                <div class="p-6 rounded-xl card bg-gray-50 border-t-4 border-red-500">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="clock" class="w-8 h-8 text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">10-15 Minute Delay</h3>
+                    <p class="text-gray-600">The average time lost due to security checks, intercom calls, and slow elevator travel between the gate and the resident's door.</p>
+                </div>
+
+                <div class="p-6 rounded-xl card bg-gray-50 border-t-4 border-yellow-500">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="shield-off" class="w-8 h-8 text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Security & Privacy Risk</h3>
+                    <p class="text-gray-600">High traffic of external personnel entering residential blocks, complicating visitor management and compromising security protocols.</p>
+                </div>
+
+                <div class="p-6 rounded-xl card bg-gray-50 border-t-4 border-green-500">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="frown" class="w-8 h-8 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Resident Dissatisfaction</h3>
+                    <p class="text-gray-600">Frustrated quick commerce users forced to descend or wait for delayed items, diminishing the core "speed" promise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 3. Technology & System Diagram -->
+    <section id="system" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="section-heading text-3xl md:text-4xl font-bold text-gray-800 mb-12 text-center">The Autonomous AeroKart System (DaaS)</h2>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left: Image/Diagram -->
+                <div class="order-2 lg:order-1 rounded-xl overflow-hidden card">
+                    <!-- Image of a drone flying through an apartment complex towards a balcony -->
+                    <img src="https://placehold.co/800x500/0f4c81/ffffff?text=AeroKart+Drone+Flying+Inside+Residential+Complex" alt="AeroKart Drone Flying Inside Residential Complex" class="w-full h-auto object-cover">
+                    <p class="text-center text-sm text-gray-500 p-3 bg-white">Illustration: Package dropped into AeroDock, loaded onto drone, drone flies to balcony receptor.</p>
+                </div>
+
+                <!-- Right: Component Breakdown -->
+                <div class="order-1 lg:order-2 space-y-8">
+                    
+                    <div class="flex space-x-4 items-start">
+                        <div class="flex-shrink-0 primary-color p-3 rounded-xl icon-box border border-[#00BCD4]">
+                            <i data-lucide="hard-drive" class="w-6 h-6 primary-color"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800">The Central AeroDock™ Hub</h4>
+                            <p class="text-gray-600">Automated Station at the gate for package intake, secure storage, drone charging, and **autonomous package loading**—the logistics core of the complex.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 items-start">
+                        <div class="flex-shrink-0 primary-color p-3 rounded-xl icon-box border border-[#00BCD4]">
+                            <i data-lucide="plane" class="w-6 h-6 primary-color"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800">Nano/Micro Autonomous Fleet</h4>
+                            <p class="text-gray-600">Compact, quiet drones using **AI collision avoidance** and geo-fencing for safe, low-altitude flight within the complex's private airspace.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 items-start">
+                        <div class="flex-shrink-0 primary-color p-3 rounded-xl icon-box border border-[#00BCD4]">
+                            <i data-lucide="package" class="w-6 h-6 primary-color"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-gray-800">Secured Window/Balcony Drop</h4>
+                            <p class="text-gray-600">Final delivery is contactless, using precise GPS/visual navigation to ensure item placement at the resident's specific location.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Smart Features: Transforming Logistics -->
+    <section id="features" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="section-heading text-3xl md:text-4xl font-bold text-gray-800 mb-12 text-center">Core Features: The Path to Smart, Self-Sufficient Logistics</h2>
+            <p class="text-center text-lg text-gray-600 mb-12 max-w-3xl mx-auto">
+                AeroKart is not just a delivery service; it’s an integrated smart layer providing security, efficiency, and data-driven management for the RWA.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Feature 1: Seamless Integration -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="zap" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">API-Driven Quick Commerce</h3>
+                    <p class="text-gray-600">Direct API integration with delivery partners (Swiggy, Zepto, BigBasket) allows them to instantly pass the package from their delivery rider to the AeroDock, eliminating waiting time and manual tracking.</p>
+                </div>
+
+                <!-- Feature 2: Airspace Security -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="lock" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Geo-Fenced Perimeter Security</h3>
+                    <p class="text-gray-600">The entire fleet operates strictly within a **geo-fenced private perimeter**. This ensures safety, compliance, and eliminates the risk of unauthorized flight paths over common areas or neighboring properties.</p>
+                </div>
+
+                <!-- Feature 3: Operational Efficiency -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="route" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">AI Route Optimization</h3>
+                    <p class="text-gray-600">AI-powered flight control maps the most energy-efficient, quiet, and rapid path from the AeroDock to the destination, dynamically adjusting for weather or temporary obstacles.</p>
+                </div>
+
+                <!-- Feature 4: Centralized Management -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="monitor" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">RWA Command Dashboard</h3>
+                    <p class="text-gray-600">A dedicated dashboard gives RWA security and management real-time visibility into all drone movements, delivery statuses, and a historical audit log for unparalleled operational control.</p>
+                </div>
+
+                <!-- Feature 5: Multi-Modal Fleet -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="box" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Payload Flexibility</h3>
+                    <p class="text-gray-600">The mixed fleet includes **Nano (up to 2kg)** and **Micro (up to 10kg)** payload drones, ensuring the system can handle small medicine orders as well as bulk weekly grocery deliveries efficiently.</p>
+                </div>
+
+                <!-- Feature 6: Contctless Handoff -->
+                <div class="p-6 rounded-xl card bg-gray-50 hover:shadow-lg transition duration-300">
+                    <div class="primary-color mb-4 inline-block icon-box p-3 rounded-full">
+                        <i data-lucide="hand-metal" class="w-7 h-7 primary-color"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">Contactless & Tamper-Proof</h3>
+                    <p class="text-gray-600">The system minimizes human interaction points. Packages are sealed at the AeroDock and drone delivery is verified via visual recognition and unique resident authentication, ensuring item integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Vision: The Smart Complex of Tomorrow -->
+    <section id="vision" class="py-16 md:py-24 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="section-heading text-3xl md:text-4xl font-bold text-gray-800 mb-12 inline-block">The Smart Complex of Tomorrow: Self-Sufficient Logistics</h2>
+            <p class="text-xl text-gray-600 mb-16 max-w-4xl mx-auto">
+                By integrating AeroKart, a residential complex moves beyond legacy delivery friction to achieve three core benefits that define a modern, smart living environment.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Pillar 1 -->
+                <div class="p-8 rounded-xl bg-white card hover:ring-4 ring-[#00BCD4]/50 transition duration-300">
+                    <i data-lucide="shield-check" class="w-10 h-10 primary-color mb-4 mx-auto"></i>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Enhanced Security</h3>
+                    <p class="text-gray-600">**Zero non-resident entry** for delivery. The system minimizes external visitor traffic inside the complex, drastically reducing security risks and improving the resident audit trail.</p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="p-8 rounded-xl bg-white card hover:ring-4 ring-[#00BCD4]/50 transition duration-300">
+                    <i data-lucide="infinity" class="w-10 h-10 primary-color mb-4 mx-auto"></i>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">24/7 Autonomy</h3>
+                    <p class="text-gray-600">The AeroDock operates continuously, providing residents with **instant, unmanned delivery capability**, regardless of peak hours, lift availability, or security staff rotation.</p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="p-8 rounded-xl bg-white card hover:ring-4 ring-[#00BCD4]/50 transition duration-300">
+                    <i data-lucide="wallet" class="w-10 h-10 primary-color mb-4 mx-auto"></i>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Cost Neutrality</h3>
+                    <p class="text-gray-600">By shifting logistics costs from security/facility staff time to an automated DaaS subscription, the RWA achieves a **cost-neutral or net-positive** amenity upgrade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 6. Footer/Contact -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4 primary-color">Get in Touch</h3>
+            <p class="mb-6 text-gray-400 max-w-xl mx-auto">
+                Ready to transform intra-premise logistics? We welcome discussions with investors and strategic RWA partners.
+            </p>
+            
+            <a href="mailto:rajkanand@gmail.com" class="inline-flex items-center px-8 py-3 btn-primary text-white font-bold rounded-xl shadow-xl text-lg hover:bg-[#008ba3]">
+                <i data-lucide="mail" class="w-5 h-5 mr-3"></i>
+                Email Us: rajkanand@gmail.com
+            </a>
+            
+            <div class="mt-8 pt-6 border-t border-gray-700 text-sm text-gray-400">
+                &copy; 2025 AeroKart. All rights reserved. | Built in Bengaluru.
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Script to render Lucide icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
